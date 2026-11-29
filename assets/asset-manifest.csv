@@ -1,0 +1,19 @@
+local_path,source_url,used_on,purpose,required
+assets/images/brand/logo.png,https://www.bzchemical.com/v2/templates/ja_mesolite/images/logo.png,All pages (header),Main logo / header banner (750x126). Replace with hi-res or vector if client supplies,yes
+assets/images/brand/logo-footer.gif,https://www.bzchemical.com/v2/templates/ja_mesolite/images/logo-sub.gif,All pages (footer),Footer sub-logo (150x70),yes
+assets/images/hero/home-hero.jpg,https://www.bzchemical.com/v2/images/stories/slideshow2/img-0.jpg,Home,Hero background (original slideshow image),yes
+assets/images/hero/home-hero-2.jpg,https://www.bzchemical.com/v2/images/stories/slideshow2/img-1.jpg,Home,Extra slideshow image (may not exist),optional
+assets/images/hero/home-hero-3.jpg,https://www.bzchemical.com/v2/images/stories/slideshow2/img-2.jpg,Home,Extra slideshow image (may not exist),optional
+assets/images/hero/home-hero-4.jpg,https://www.bzchemical.com/v2/images/stories/slideshow2/img-3.jpg,Home,Extra slideshow image (may not exist),optional
+assets/images/quicklinks/our-company.jpg,https://www.bzchemical.com/v2/images/pic10.jpg,Home (quick links),Quick-link button → Our Company,yes
+assets/images/quicklinks/our-product.jpg,https://www.bzchemical.com/v2/images/pic8.jpg,Home (quick links),Quick-link button → Our Product,yes
+assets/images/quicklinks/business-partners.jpg,https://www.bzchemical.com/v2/images/pic9.jpg,Home (quick links),Quick-link button → Our Business Partners,yes
+assets/images/quicklinks/online-enquiry.jpg,https://www.bzchemical.com/v2/images/pic11.jpg,Home (quick links),Quick-link button → Online Enquiry,yes
+assets/images/pages/contact-box.jpg,https://www.bzchemical.com/images/stories/pic4.jpg,Contact Us,Image from the old sidebar contact box,yes
+assets/images/pages/about-us.jpg,https://www.bzchemical.com/images/stories/pic_aboutUs.jpg,About Us,Page banner,yes
+assets/images/pages/our-company.jpg,https://www.bzchemical.com/v2/images/pic_company.jpg,Our Company + Home intro,Page banner / intro image,yes
+assets/images/pages/products.jpg,https://www.bzchemical.com/images/stories/pic_product.jpg,Our Product + all 15 category pages,Page banner,yes
+assets/images/pages/business-partners.jpg,https://www.bzchemical.com/images/stories/pic_business.jpg,Our Business Partners,Page banner,yes
+assets/images/pages/online-enquiry.jpg,https://www.bzchemical.com/v2/images/stories/contact.jpg,Online Enquiry,Side-panel image,yes
+assets/images/ui/dot.jpg,https://www.bzchemical.com/images/stories/pic_dot.jpg,(reference only),Old bullet dot; replaced by SVG icons,optional
+assets/images/ui/backtotop.jpg,https://www.bzchemical.com/images/stories/backtotop.jpg,(reference only),Old back-to-top icon; replaced by a button,optional

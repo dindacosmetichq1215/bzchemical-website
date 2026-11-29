@@ -1,0 +1,57 @@
+{
+  "banner_image": "assets/images/pages/business-partners.jpg",
+  "intro": "Please select from the categories below for more details :",
+  "sectors": [
+    {
+      "old_anchor": "1", "anchor": "food-factories",
+      "index_label": "Food Factories / Manufacturer",
+      "title": "Food Factories / Manufacturer",
+      "paragraphs": [
+        "We has been supplies to various food grade chemicals to food & beverage processing plant such as breweries dairy plant, soft drink manufacturer, meat processing and many others. Our high quality products and equipment complement each others to reduce wastage and energy save to give optimum results.",
+        "We also supply our products in rail transport cleaning & maintenance, general engineering workshop, aviation general cleaning company throughout our country."
+      ]
+    },
+    {
+      "old_anchor": "2", "anchor": "petrol-stations",
+      "index_label": "Petrol Station Operator",
+      "title": "Petrol Station Operator",
+      "paragraphs": ["We have been supplies our products to petrol station operator such as Petronas, Shell, Mobil/Esso, and BHP throughout the country to do the cleaning at their heavy traffic buildings. We are constantly supply more than 300 station till now."]
+    },
+    {
+      "old_anchor": "3", "anchor": "janitor-cleaning",
+      "index_label": "Janitor and Cleaning Services Provider",
+      "title": "Janitor and Cleaning Services Provider",
+      "paragraphs": ["Our products was well known by janitor and cleaning services company due to finish quality and final cost effectiveness. This is due to demanding a high level of cleanliness and hygiene standard by most of their customers."]
+    },
+    {
+      "old_anchor": "4", "anchor": "commercial-building",
+      "index_label": "Commercial Building & Maintenance Operator",
+      "title": "Commercial Building & Maintenance",
+      "paragraphs": ["Our products also has been specified by most of high rise building, hospital, office, municipal/state government contract customers because of problem solved and technical expertise provided. Our products able to solve such as external cleaning, grease accumulation, control odour, disinfectant and wastewaters treatment plants."]
+    },
+    {
+      "old_anchor": "5", "anchor": "food-chains-restaurants",
+      "index_label": "Food Chains and Restaurants",
+      "title": "Food Chains and Restaurants",
+      "paragraphs": ["With our products quality and effectiveness we are able to solve food chains & restaurants kitchen through hygienic process and good dispensing system."]
+    },
+    {
+      "old_anchor": "6", "anchor": "hotel-resort",
+      "index_label": "Hotel, Resort and Gold Club Operator",
+      "title": "Hotel, Resort and Gold Club Operator",
+      "paragraphs": ["We are offer very competitive packages to this customer through our products, training and sales after services by our technical expertise. We covered from kitchen, housekeeping washroom and laundry chemical with our finest quality products compare with our competitor."]
+    },
+    {
+      "old_anchor": "7", "anchor": "canopy-signboard",
+      "index_label": "Canopy and Signboard Cleaning Company",
+      "title": "Canopy and Signboard Cleaning Company",
+      "paragraphs": ["We also supply safe chemicals to clean the canopy and signboard without damaging or faded the printing material surfaces."]
+    },
+    {
+      "old_anchor": "8", "anchor": "oil-gas-rigwash",
+      "index_label": "Oil and Gas Exploration Co/Rigwash",
+      "title": "Oil and Gas Exploration Co / Rig wash",
+      "paragraphs": ["We also supply the proven chemical to oil & gas company to do the cleaning, maintenance and rig wash chemicals. This is safe product and biogradable materials to environment."]
+    }
+  ]
+}

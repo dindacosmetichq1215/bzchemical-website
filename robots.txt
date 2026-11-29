@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /send-enquiry.php
+Disallow: /thank-you.html
+
+Sitemap: https://www.bzchemical.com/sitemap.xml

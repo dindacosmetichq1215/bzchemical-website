@@ -1,0 +1,65 @@
+{
+  "company": {
+    "legal_name": "BZ CHEMICAL INDUSTRIES (M) SDN BHD",
+    "short_name": "BZ Chemical",
+    "founded": "December 1996",
+    "address_lines": [
+      "No. 41A, Jalan SG3/12,",
+      "Pusat Bandar Sri Gombak,",
+      "68100 Batu Caves,",
+      "Selangor Darul Ehsan.",
+      "Malaysia."
+    ],
+    "address_single_line": "No. 41A, Jalan SG3/12, Pusat Bandar Sri Gombak, 68100 Batu Caves, Selangor Darul Ehsan, Malaysia",
+    "phone_display": "+603 - 6188 8477",
+    "phone_link": "tel:+60361888477",
+    "fax_display": "+603 - 6184 1559",
+    "email": "info@bzchemical.com",
+    "email_link": "mailto:info@bzchemical.com"
+  },
+  "map": {
+    "embed_src": "https://www.google.com/maps?q=No.+41A,+Jalan+SG3/12,+Pusat+Bandar+Sri+Gombak,+68100+Batu+Caves,+Selangor,+Malaysia&output=embed",
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=No.+41A,+Jalan+SG3/12,+Pusat+Bandar+Sri+Gombak,+68100+Batu+Caves,+Selangor,+Malaysia"
+  },
+  "seo": {
+    "home_title": "BZ CHEMICAL INDUSTRIES (M) SDN BHD",
+    "meta_description": "BZ Chemical - Manufacturer and Distributor of Industrial, Maintenance and Hygiene Cleaning Chemical for institutional. i.e Offices, Factory, Hotel, Hospital, Clinic, Houses etc.",
+    "meta_keywords": "Malaysia Industrial Cleaning Chemical Suppliers, bz chemical, cleaning chemicals,hygiene cleaning chemicals,industrial cleaning chemicals,Aromok,Strawbery Freshner,Rig Wash",
+    "page_titles": {
+      "index.html": "BZ CHEMICAL INDUSTRIES (M) SDN BHD",
+      "about-us.html": "About Us | BZ Chemical",
+      "our-company.html": "Our Company | BZ Chemical",
+      "products.html": "Our Products | BZ Chemical",
+      "business-partners.html": "Our Business Partners | BZ Chemical",
+      "online-enquiry.html": "Online Enquiry | BZ Chemical",
+      "contact-us.html": "Contact Us | BZ Chemical",
+      "category_pattern": "{Category} | Our Product | BZ Chemical"
+    }
+  },
+  "main_menu": [
+    { "label": "Home", "url": "index.html" },
+    { "label": "About Us", "url": "about-us.html" },
+    { "label": "Our Product", "url": "products.html", "has_mega_menu": true },
+    { "label": "Our Company", "url": "our-company.html" },
+    { "label": "Our Business Partners", "url": "business-partners.html" },
+    { "label": "Online Enquiry", "url": "online-enquiry.html", "header_style": "accent button" },
+    { "label": "Contact Us", "url": "contact-us.html" }
+  ],
+  "quick_links": [
+    { "label": "Our Company", "url": "our-company.html", "image": "assets/images/quicklinks/our-company.jpg" },
+    { "label": "Our Product", "url": "products.html", "image": "assets/images/quicklinks/our-product.jpg" },
+    { "label": "Our Business Partners", "url": "business-partners.html", "image": "assets/images/quicklinks/business-partners.jpg" },
+    { "label": "Online Enquiry", "url": "online-enquiry.html", "image": "assets/images/quicklinks/online-enquiry.jpg" }
+  ],
+  "footer": {
+    "copyright": "Copyright © {year} BZ Chemical. All Rights Reserved.",
+    "credit_text": "Designed by designetworks.com",
+    "credit_url": "http://www.designetworks.com/"
+  },
+  "whatsapp": {
+    "enabled": false,
+    "number_international": "",
+    "note": "The current site has no WhatsApp. Enable only once the client confirms a number (e.g. 60123456789, no + or spaces)."
+  },
+  "social_links": []
+}

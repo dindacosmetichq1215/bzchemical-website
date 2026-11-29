@@ -1,0 +1,79 @@
+{
+  "home": {
+    "hero_image": "assets/images/hero/home-hero.jpg",
+    "heading": "BZ Chemical",
+    "paragraphs": [
+      "<strong>BZ CHEMICAL INDUSTRIES</strong> is a nationwide chemical manufacturer that specializes in cleaning chemical products and system specifically designed for hard surface cleaning in various industries. For the past ten years, we have been continuing investing our profit into research and developments. The outcome of this research enable us to develop our Customized Chemical Program, which give us the unique ability to custom blend chemicals to meet our customers requirement that has increased the product performance and productivity.",
+      "This innovative technology has fuelled our growth which resulted, we are now one of the fastest growing industrial cleaning chemicals in the region. BZ CHEMICAL INDUSTRIES is recognized among food processing, oil & gas exploration and building maintenance industries, by having value added premium products and systems. We attribute much our success to the value we provide to our customers in the form of product performance and services."
+    ]
+  },
+  "about_us": {
+    "banner_image": "assets/images/pages/about-us.jpg",
+    "mission": {
+      "label": "MISSION",
+      "text": "To be the best and innovative manufacturer and supplier of industrial, maintenance and hygiene cleaning chemicals which products meet high international standard. The consistent high quality comes together with good manufacturing practice and environmental friendly raw material."
+    },
+    "vision": {
+      "label": "VISION",
+      "text": "Bz Chemical Industries team is recognized as a respected and reliable supplier of industrial cleaning chemical products through:",
+      "points": [
+        "Commitment and dedication to our stated values and mission",
+        "Highly motivated and competent people",
+        "Increasing our turnover,production,quality and deliveries whilst maintain our standards of excellence <strong>IN A WINNING ENVIRONMENT</strong>"
+      ]
+    },
+    "quality": {
+      "label": "QUALITY",
+      "text": "Internationally formulated and complied with British Standard based on hygienic practice and safe for food processing. The raw materials are imported from reputable international suppliers suich as KOA Chemical, Hunstman Corporation, BASF Chemical, AKZO NOBEL, and RHODIA etc",
+      "supplier_names_as_written": ["KOA Chemical", "Hunstman Corporation", "BASF Chemical", "AKZO NOBEL", "RHODIA"]
+    },
+    "type_of_business": {
+      "label": "TYPE OF BUSINESS",
+      "text": "Manufacturer and Distributor of Industrial, Maintenance and Hygiene Cleaning Chemical for Industrial, institutional. i.e Oil & Gas exploration ,Food  Factory, Hotel, Hospital, Clinic,  etc.",
+      "sectors": ["Oil & Gas exploration", "Food Factory", "Hotel", "Hospital", "Clinic"]
+    }
+  },
+  "our_company": {
+    "banner_image": "assets/images/pages/our-company.jpg",
+    "paragraphs": [
+      "<strong>Bz Chemical</strong> Industries was founded in December 1996 by a group of Malaysian entrepreneurs with a common vision to establish Malaysian multinational conglomerate in the manufacturing of industrial, maintenance and hygiene cleaning chemicals.",
+      "It takes time to develop & grow a business properly and that is what we have been doing for all of these years. More than 12 years of experience and success confirms our philosophy that only way we can earn and retain a customer's patronage is by continuing to deliver objective value for money in terms of reliable high quality products and services.",
+      "In 1996, Bz Chemical Industries began as a small company specializing in transportation and trading cleaning chemicals. In 1998 we branched out by manufacturing our products through our expertise by using technologies from U.K and research and development. With construction of a new manufacturing facility in May 2001, since then it allowed us to rapidly move into industrial hard surface water based cleaning chemicals. Through our research and development effort we have been able to develop superior products and services. With combined workforces to continuously provide world-class products and services at the competitive cost for optimum results."
+    ],
+    "timeline": [
+      { "date": "December 1996", "text": "Founded by a group of Malaysian entrepreneurs; began specializing in transportation and trading cleaning chemicals" },
+      { "date": "1998", "text": "Branched out by manufacturing our products, using technologies from U.K and research and development" },
+      { "date": "May 2001", "text": "Construction of a new manufacturing facility, moving into industrial hard surface water based cleaning chemicals" }
+    ]
+  },
+  "online_enquiry": {
+    "image": "assets/images/pages/online-enquiry.jpg",
+    "intro": "We are here to help and we aim to resolve any problem. Please fill in the email form below and one of our Customer Care team will get back to you as soon as possible.",
+    "recipient": "info@bzchemical.com",
+    "fields": [
+      { "name": "name", "label": "Enter your Name", "type": "text", "required": true },
+      { "name": "email", "label": "E-mail address", "type": "email", "required": true },
+      { "name": "phone", "label": "Contact No (hp/Office)", "type": "tel", "required": true },
+      { "name": "type[]", "label": "Enquiry Type", "type": "checkbox-group", "required": false,
+        "options": ["Request Catalogue", "Request Quotation", "Specification"] },
+      { "name": "subject", "label": "Message Subject", "type": "text", "required": true },
+      { "name": "message", "label": "Enter your Message", "type": "textarea", "required": true },
+      { "name": "copy", "label": "E-mail a copy of this message to your own address", "type": "checkbox", "required": false }
+    ],
+    "submit_label": "Send Enquiry",
+    "url_prefill": {
+      "type": "quotation | catalogue | specification → ticks the matching checkbox",
+      "product": "fills Message Subject with 'Enquiry: <product>'"
+    }
+  },
+  "contact_us": {
+    "note": "Address, phone, fax, email and map come from site.json."
+  },
+  "thank_you": {
+    "heading": "Thank You",
+    "text": "Your enquiry has been sent. One of our Customer Care team will get back to you as soon as possible."
+  },
+  "not_found": {
+    "heading": "Page Not Found"
+  }
+}

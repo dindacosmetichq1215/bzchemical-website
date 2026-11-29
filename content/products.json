@@ -1,0 +1,621 @@
+{
+  "intro": "Click The Categories Below to see details.",
+  "categories": [
+    {
+      "order": 1,
+      "name": "Degreaser",
+      "slug": "degreaser",
+      "url": "products/degreaser.html",
+      "old_article_id": 101,
+      "product_count": 5,
+      "products": [
+        {
+          "name": "AROMOK",
+          "slug": "aromok",
+          "description": "AROMOK is a specialist cleaner and degreaser which readily emulsifies oil, protein, vegertable and general grime. AROMOK is effective for a wide variety of cleaning operation including floors and wall as well as most processing equipment, production floor. Due to its non-tainting bactericidal properties it is particularly suitable for hygiene operation.",
+          "table": {
+            "headers": [
+              "FEATURES",
+              "BENEFITS"
+            ],
+            "rows": [
+              {
+                "feature": "Bactericidal",
+                "benefit": "AROMOK contains is a quaternary ammonium biocide which is active againts a broad spectrum of bacteria"
+              },
+              {
+                "feature": "Biodegradable",
+                "benefit": "AROMOK is fully biodegradable in both hard and soft water areas"
+              },
+              {
+                "feature": "Economical",
+                "benefit": "AROMOK can be diluted with up 30 parts of water"
+              },
+              {
+                "feature": "Effective",
+                "benefit": "AROMOK is specifically formulated to dissolve grease and grime without the need for hard scrubbing"
+              },
+              {
+                "feature": "Unperfumed",
+                "benefit": "AROMOK leaves no taint or smell on surfaces"
+              },
+              {
+                "feature": "Safe",
+                "benefit": "AROMOK is non-flammable and solvent free"
+              }
+            ]
+          }
+        },
+        {
+          "name": "GREASE BUSTER",
+          "slug": "grease-buster",
+          "description": "Grease Buster is a specialized degreaser which rapidly removes industrial grease, animal fats, blood, protein and waste. Ideally for food industry. Grease Buster is effective for a wide variety of cleaning operation, that including floors and walls as most food procesing equipment, containers, work tables, production floor, drains and waste disposal units, leaving the surfaces bacteria free."
+        },
+        {
+          "name": "SOLVENT DEGREASER",
+          "slug": "solvent-degreaser",
+          "description": "Solvent Degreaser is a concentrate emulsifiable solvent degreaser, designed to cut quickly though grease and grime. Use undiluted or dilute with paraffin or white spirit resulting in extremely low in-use cost."
+        },
+        {
+          "name": "SAFETY SOLVENT",
+          "slug": "safety-solvent",
+          "description": "A fully inhibited chlorinated hydrocarbon solvent formulated to clean electrical equipment and to remove oil, dirt and grime from general machinery and equipment. Cab be applied by spray, cloth or by using dip tank and also suitable for use in vapor phase degreasing. It is non-flammable and highly non-conductive."
+        },
+        {
+          "name": "CLEAVER (CONCENTRATED DEGREASER)",
+          "slug": "cleaver-concentrated-degreaser",
+          "description": "A highly concentrated solvent free cleaner and degreaser containing a blend of non caustic alkaline and versatile surface active agents, to remove grease, oil and other types of stubborn grime from a variety of surfaces. Powerful degreaser for mineral oil and lift dirt."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "Detergent",
+      "slug": "detergent",
+      "url": "products/detergent.html",
+      "old_article_id": 100,
+      "product_count": 9,
+      "products": [
+        {
+          "name": "SUPER KLEEN",
+          "slug": "super-kleen",
+          "description": "Super Kleen is a combination of powerful blend detergents with high levels of skin conditioning agent which make it ideally for general hard surface cleaning as well as dish washing",
+          "table": {
+            "headers": [
+              "FEATURES",
+              "BENEFITS"
+            ],
+            "rows": [
+              {
+                "feature": "Biodegradable",
+                "benefit": "Super Kleen is fully biodegradable in both hardand soft water areas."
+              },
+              {
+                "feature": "Economical",
+                "benefit": "Super Kleen is concentrated and can be diluted with water"
+              },
+              {
+                "feature": "Effective",
+                "benefit": "Super Kleen is specially formulated to dissolve, grease and grime without the need for hard scrubbing."
+              },
+              {
+                "feature": "Skin Conditioner",
+                "benefit": "Super Kleen leaves hand soft"
+              },
+              {
+                "feature": "Perfume",
+                "benefit": "Super Kleen contains a pleas citrus aroma"
+              },
+              {
+                "feature": "Steak - Free Rinsing",
+                "benefit": "Super Kleen leaves dishes steak free, therefore no need to use unhygienic towels"
+              }
+            ]
+          }
+        },
+        {
+          "name": "NONI",
+          "slug": "noni",
+          "description": "Noni is combination of powerful blend detergents with high level of skin conditioning agent which make it ideally for multi purpose cleaning as well as dish washing."
+        },
+        {
+          "name": "SILVER SHINE",
+          "slug": "silver-shine",
+          "description": "Silver Shine is latest formulation to shine the surfaces of material origin from SILVER and BRASS. This is a safe and fast method by soaking the parts in few minutes into concentrate. After few minutes, take out and rinse with plenty of water and wipe with clean cloth. The parts will shine and sparkling as original. SILVER SHINE is also can be used for hard stain or water scale removing into floor or toilet bowl when acid based detergent required. Please dilute with water accordingly before use."
+        },
+        {
+          "name": "ALKALINE CLEANER",
+          "slug": "alkaline-cleaner",
+          "description": "Alkaline Cleaner is a blend of caustic alkalis and special surface active agent which combine to provide a powerful, viscous liquid cleaner. Alkaline Cleaner clings to the surface dissolving and decarbonising deposits of fats, grease and oil from ovens, cooking utensils, deep fat friers and other kitchen equipment. It can also be used for air-condition coil cleaning jobs."
+        },
+        {
+          "name": "BZ DESTAINER",
+          "slug": "bz-destainer",
+          "description": "Crockery and Utensil Distaining Powder. A soluble free flowing detergent powder developed for the quick and safe removal of stains from urns, teapots and cup made of stainless steel, plated ware, chinaware and plastic ( including melamine ). For catering and food processing industry."
+        },
+        {
+          "name": "BZ ANTI FOAM",
+          "slug": "bz-anti-foam",
+          "description": null,
+          "note": "Listed in the original jump links but no description exists. See BUILD-PROMPT §14 decision 4."
+        },
+        {
+          "name": "BZ POWERCUT",
+          "slug": "bz-powercut",
+          "description": "Powercut is a caustic based, degreasing powder concentrate, which is effective for the heaviest cleaning and degreasing operations. Due to high concentration of sequestrates present in Powercut, it can be used in both hard and soft water areas."
+        },
+        {
+          "name": "BZ CREAM CLEANER",
+          "slug": "bz-cream-cleaner",
+          "description": "A powerful cream cleanser with mild abrasive media, suitable for removing even stubborn stains from most hard surfaces, including baths, sinks, cookers, stainless steel sinks and fitments, tiled areas and paintwork surfaces. Suitable for external highrise building cleaning with coated alucarbon material without scratches."
+        },
+        {
+          "name": "MULTI PURPOSE STRAWBERRY",
+          "slug": "multi-purpose-strawberry",
+          "description": "Multipurpose Strawberry is a powerful detergent suitable for contract cleaning company which makes it ideally for multipurpose floor cleaning as well as dish washing."
+        },
+        {
+          "name": "BZ POWDER DETERGENT",
+          "slug": "bz-powder-detergent",
+          "description": "Multi purpose powder detergent for floor cleaner or laundry purpose."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "Bleach",
+      "slug": "bleach",
+      "url": "products/bleach.html",
+      "old_article_id": 99,
+      "product_count": 4,
+      "products": [
+        {
+          "name": "SODIUM HYPOCHLORITE",
+          "slug": "sodium-hypochlorite",
+          "description": "A powerful 10% hypochlorite disinfectant which kills all known germs and destroys unpleasant odors by oxidation. Secure concentrated bleach can be used for general disinfection of drains, toilets, sinks and waste bins."
+        },
+        {
+          "name": "BZ SANIKLOR",
+          "slug": "bz-saniklor",
+          "description": "General purpose bactericidal detergant powder. Consists of mild alkaline, surfactants and orgenochlorine bactericides. It has been specially developed to remove grease, body fats and general soiling from tiles and most other surfaces. BZ SANIKLOR doesn't not foam and therefore can be used to clean the surrounds of swimming pools and leisure pool areas."
+        },
+        {
+          "name": "BZ KLOROK",
+          "slug": "bz-klorok",
+          "description": "A powerful hypochlorite detergent which kills all known germs and to remove stain from white fabric and can be use for general disinfection of drains, toilets, sinks and waste bins"
+        },
+        {
+          "name": "SWIMMING POOL CHLORINE",
+          "slug": "swimming-pool-chlorine",
+          "description": "70% active chlorine for pool water treatment"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "Freshener",
+      "slug": "freshener",
+      "url": "products/freshener.html",
+      "old_article_id": 98,
+      "product_count": 6,
+      "products": [
+        {
+          "name": "STRAWBERRY FRESHENER",
+          "slug": "strawberry-freshener",
+          "description": "Strawberry Freshener clean disinfects and deodorized all washable surfaces in one labour saving operation. It will remove unpleasant dour with neutral strawberry perfume. Strawberry Freshener is fully biogredable, containing no caustic, acid or harmful solvent. It is contain a quaternary ammonium biocide for broad spectrum of bactericidal kill.",
+          "table": {
+            "headers": [
+              "FEATURES",
+              "BENEFITS"
+            ],
+            "rows": [
+              {
+                "feature": "Biodegradable",
+                "benefit": "Strawberry Freshener is fully biodegradable."
+              },
+              {
+                "feature": "Economical",
+                "benefit": "Strawberry Freshener is concentrated and can be diluted with water."
+              },
+              {
+                "feature": "Effective",
+                "benefit": "Strawberry Freshener is formulated to clean, disinfectant and deodorized floor without rinsing (3 in 1)."
+              },
+              {
+                "feature": "Perfume",
+                "benefit": "Strawberry Freshener is using neutral fine aroma and lasting(proven)"
+              }
+            ]
+          }
+        },
+        {
+          "name": "LEMON FRESHENER",
+          "slug": "lemon-freshener",
+          "description": "Lemon Freshener clean, disinfects and deodorized all washable surface in one labour saving operation. It will removing unpleasant odour with neutral lemon perfume. Lemon perfumed is fully biodegradable, containing no caustic acid or harmful solvent. It is contain a quaternary ammonium biocide for broad spectrum of bactericidal kill."
+        },
+        {
+          "name": "LAVENDER FRESHENER",
+          "slug": "lavender-freshener",
+          "description": "Lavender Freshener clean, disinfects and deodorized all washable surface in one labour saving operation. It will removing unpleasant odour with neutral lavender perfume. Lavender perfumed is fully biodegradable, containing no caustic acid or harmful solvent. It is contain a quaternary ammonium biocide for broad spectrum of bactericidal kill."
+        },
+        {
+          "name": "APPLE FRESHENER",
+          "slug": "apple-freshener",
+          "description": "Apple freshener clean, disinfects and deodorized all washable surface in one labour saving operation. It will removing unpleasant odour with neutral apple perfume. Apple perfumed is fully biodegradable, containing no caustic acid or harmful solvent. It is contain a quaternary ammonium biocide for broad spectrum of bactericidal kill."
+        },
+        {
+          "name": "FLORAL DREAM FRESHENER",
+          "slug": "floral-dream-freshener",
+          "description": "Floral Dream Freshener clean, disinfects and deodorized all washable surfaces in one labor saving operation. It wills removing unpleasant odour with neutral floral dream perfume. Floral Dream Freshener is fully biodegradable, containing no caustic, acid or harmful solvent. It is contain a quaternary ammonium biocide for broad spectrum of bactericidal kill."
+        },
+        {
+          "name": "ORANGE FRESHENER",
+          "slug": "orange-freshener",
+          "description": "Orange Freshener clean, disinfects and deodorized all washable surfaces in one labor saving operation. It wills removing unpleasant odour with neutral floral dream perfume. Orange Freshener is fully biodegradable, containing no caustic, acid or harmful solvent. It is contain a quaternary ammonium biocide for broad spectrum of bactericidal kill."
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "name": "Toilet Maintenance",
+      "slug": "toilet-maintenance",
+      "url": "products/toilet-maintenance.html",
+      "old_article_id": 97,
+      "product_count": 4,
+      "products": [
+        {
+          "name": "PINE CLEANER",
+          "slug": "pine-cleaner",
+          "description": "Pine Cleaner is a highly concentrated bactericidal cleaner widely used in hospital, school and public toilet for clean the floors, wall and other hard surface. A blend or surfactants combined with pure of pine oil to clean and disinfect of all washable surfaces, economically and effeciently in one operation."
+        },
+        {
+          "name": "TOILET BOWL CLEANER",
+          "slug": "toilet-bowl-cleaner",
+          "description": "Combines highly active in organic acid with wetting agents, resulting in a Toilet Cleaner which actively discales, disinfect and deodorizes in one simple operation. Its clings to surface removing scale and algae, and with and anti microbal value of 50, its eradicates odor producing bacteria to leave ceramic toilet and urinal sparkling clean"
+        },
+        {
+          "name": "SPEEDEE ACT",
+          "slug": "speedee-act",
+          "description": "A blend of organic acids and wetting agents, specifically formulated to descale, disinfect and deodorize toilets and urinals, buit is also widely used to clean swimming pool areas."
+        },
+        {
+          "name": "DEODORANT BLOCK",
+          "slug": "deodorant-block",
+          "description": "A urinal block is made off 100% pure paradichlorobenzene plus with lemon or strawberry fragrance.Toss in urinal,trash receptacle or whenever deodorizing is needed.Urinal Block performance is not affected by water."
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "name": "Hand Soap",
+      "slug": "hand-soap",
+      "url": "products/hand-soap.html",
+      "old_article_id": 96,
+      "product_count": 6,
+      "products": [
+        {
+          "name": "HEAVY DUTY HAND SOAP",
+          "slug": "heavy-duty-hand-soap",
+          "description": "heavy Duty Hand Soap remove grease and grime from the most heavily soiled hands. Selected soap are blended with Lanolin and Glycerin to remove soiling without drying skin. Heavy Duty Hand Soap contain Lyptomene with aids the healing cuts and abrasions enabling skin rejuvenation."
+        },
+        {
+          "name": "BZ INDUSTRIAL HAND CLEANER",
+          "slug": "bz-industrial-hand-cleaner",
+          "description": "Contain a lend of surface active agents, soap, emulsifiers, water softeners and skin conditioners combined with mild synthetic scrubbing agents. It is a safe, fact-acting heavy duty hand cleansing gel, specifically formulated to remove even ingrained heavy soiling at the same time re-moisturizing the skin to leave hands supple",
+          "note": "jump link says \"BZ Waterless Hand Gel\""
+        },
+        {
+          "name": "LUXURY HAND SOAP",
+          "slug": "luxury-hand-soap",
+          "description": "Luxury Hand Soap with its combination of pearlised lotion soaps is ideally suited for use in all washroom for hand and body washing. Contains Lyptomene which aids to healing of cuts and abrasions."
+        },
+        {
+          "name": "BZ HAND SOAP",
+          "slug": "bz-hand-soap",
+          "description": "Bz Hand Soap with its combination of lotion soap is ideally suited for use in all washrooms for hand and body washing. Contains Lyptomene which aids to healing of cuts and abrasions."
+        },
+        {
+          "name": "BZ BARRIER CREAM WITH LANOLIN",
+          "slug": "bz-barrier-cream-with-lanolin",
+          "description": "Blend lanolin and emollients with water resistant oils to provide a protective layer againts solvents and many soils found in industry. In addition to being excellent general purpose barrier cream, it also an ideal after wash conditioning re-moisturizer, leaving skin supple"
+        },
+        {
+          "name": "BZ BIOCIDAL HAND SOAP",
+          "slug": "bz-biocidal-hand-soap",
+          "description": "Bz Biocidal Handsoap is a sophisticated blend of mild soaps and a powerful food safe biocide. Bz Biocidal Handsoap is not perfumed and is non-tainting, ideally suitable for the hospital, catering and food processing industries.",
+          "table": {
+            "headers": [
+              "FEATURES",
+              "BENEFITS"
+            ],
+            "rows": [
+              {
+                "feature": "Bactericidal",
+                "benefit": "Bz Biocidal Hand Soap is a completely effective Bactericidal cleaner which protects the skin from re-infection between washes."
+              },
+              {
+                "feature": "Economical",
+                "benefit": "Bz Biocidal Hand Soap can be used sparingly, only a small amount is required to clean the hands"
+              },
+              {
+                "feature": "Effective",
+                "benefit": "Bz Biocidal Hand Soap creates a cream lather even in the hardest water"
+              },
+              {
+                "feature": "Biodegradable",
+                "benefit": "Bz Biocidal Hand Soap is fully biodegradable in both hard and soft water areas."
+              },
+              {
+                "feature": "Non-tainting",
+                "benefit": "Bz Biocidal Hand Soap is non-perfumed and contains an FDA approved biocide making it ideal for use in hospital and food processing areas"
+              },
+              {
+                "feature": "Approved",
+                "benefit": "Bz Biocidal Hand Soap is fully approved by the Royal Institute of Public Health and Hygiene"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "name": "Body Care",
+      "slug": "body-care",
+      "url": "products/body-care.html",
+      "old_article_id": 95,
+      "product_count": 1,
+      "products": [
+        {
+          "name": "BZ HAND & BODY SHAMPOO",
+          "slug": "bz-hand-body-shampoo",
+          "description": "Bz Hand & Body Shampoo blends effective mild soaps and pearlising agents with a fresh rose fragrance. BZ Hand & Body Shampoo removes everyday dirt and grime, leaving skin clean, soft and lightly perfumed."
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "name": "Glass Cleaner",
+      "slug": "glass-cleaner",
+      "url": "products/glass-cleaner.html",
+      "old_article_id": 94,
+      "product_count": 2,
+      "products": [
+        {
+          "name": "GLASS CLEANER",
+          "slug": "glass-cleaner",
+          "description": "A special blend of surfactants and grease remover to clean and polish glass surfaces and mirror leaving a sparking streak free finish"
+        },
+        {
+          "name": "SUPER GLASS CLEANER",
+          "slug": "super-glass-cleaner",
+          "description": "A super concentrated,heavy duty glass cleaner for use on windows,mirrors etc.Super Glass Cleaner does superb job of quickly removing road film.oily soil,dirt from all hard surfaces,but will absolutely not spot,streak or leave a hazy film."
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "name": "Floor Specialist",
+      "slug": "floor-specialist",
+      "url": "products/floor-specialist.html",
+      "old_article_id": 93,
+      "product_count": 10,
+      "products": [
+        {
+          "name": "MOSAIC CLEANER",
+          "slug": "mosaic-cleaner",
+          "description": "A blend of inorganic acids and special surface active agent, coupled with a unique acid inhibitor. It is an extremely effective cleaner for the removal of cements, mortar strains, lime scale deposits, efflorescence and for the derusting of steel surface."
+        },
+        {
+          "name": "CARPET EXTRACTION SHAMPOO",
+          "slug": "carpet-extraction-shampoo",
+          "description": "Blend control foaming detergent with brightening agent to leave carpet thoroughly clean and spot free when used thru a soil extraction machine."
+        },
+        {
+          "name": "BIOTEK PINE",
+          "slug": "biotek-pine",
+          "description": "A multi purpose products formulated to clean and disinfect floors, wall and other hard surface effeciently while at the same removing unpleasant odors with pine fragance."
+        },
+        {
+          "name": "BIOTEK CITRUS",
+          "slug": "biotek-citrus",
+          "description": "A multi purpose products formulated to clean and disinfect floors, wall and other hard surface effeciently while at the same removing unpleasant odors with citrus fragance."
+        },
+        {
+          "name": "BIOTEK ODOURLESS",
+          "slug": "biotek-odourless",
+          "description": "A multi purpose formulated to clean and disinfects floor, wall and other hard surface effeciently while at the same time removing upleasant odors."
+        },
+        {
+          "name": "BIOTEK HARD SURFACE CLEANER",
+          "slug": "biotek-hard-surface-cleaner",
+          "description": "A heavy duty product which combines powerful detergent with emulsifiers for removal of fresh and ingrained grime for many hard surfaces efficiently"
+        },
+        {
+          "name": "BZ FLOOR POLISH",
+          "slug": "bz-floor-polish",
+          "description": "A high solid metal-interlocked emulsion floor polish formulated to give a high degree of gloss, leveling and good black heel mark resistance."
+        },
+        {
+          "name": "BZ FLOOR SEAL",
+          "slug": "bz-floor-seal",
+          "description": "Combines acrylic and urethane polymers with waxes and dispersing agents to provide a tough durable water based seal for many surfaces."
+        },
+        {
+          "name": "BZ POXY SEAL",
+          "slug": "bz-poxy-seal",
+          "description": "A single park clears thermoplastic acrylic copolymer solution for the coating of various substrates indoor or outdoor. BZ POXY SEAL will effectively coating many surface including wood, metal or brick wall for cement floor and concrete roof tiles.",
+          "table": {
+            "headers": [
+              "ADVANTAGES",
+              ""
+            ],
+            "rows": [
+              {
+                "feature": "Water Proof",
+                "benefit": "It prevent moisture penetration throw your floors. Thus warehouse that coated BZ POXY SEAL with has lower moisture and it prevent your goods from rust and spoilt"
+              },
+              {
+                "feature": "Easy Cleaning",
+                "benefit": "Floorings that coated with BZ POXY SEAL are found very easily clean"
+              },
+              {
+                "feature": "Good Adhension",
+                "benefit": "BZ POXY SEAL not only able to coat on cement floors, it also suitable for metal, wood and painted surfaces"
+              },
+              {
+                "feature": "Weather Resistant",
+                "benefit": "Surfaces coated with area able to stand sunlight without yellowing. Very hard it protects the floorings from being damaged. Anti-dust it made the daily cleaning and sweeping easier"
+              },
+              {
+                "feature": "Anti Tyre being Used",
+                "benefit": "It prevent any tyre marks left on the floor especially when forklift are being used"
+              }
+            ]
+          }
+        },
+        {
+          "name": "BZ BUFFING SOLUTION",
+          "slug": "bz-buffing-solution",
+          "description": "Spray buff emulsion combine cleaner and polish for maintaining polished floors giving an improved overall cleaning standard with a durable and hard wearing surface. The detergent additive in BZ Buffing Solution provides good wear resistant film with low dirt absorption and good water repellency."
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "name": "Food Sanitizer",
+      "slug": "food-sanitizer",
+      "url": "products/food-sanitizer.html",
+      "old_article_id": 92,
+      "product_count": 3,
+      "products": [
+        {
+          "name": "HEAVY DUTY SANITIZER",
+          "slug": "heavy-duty-sanitizer",
+          "description": "Heavy Duty Sanitizer is concentrate sanitizer for the food industry. A blend of high activity detergent, water softening agents and powerful quaternary ammonium biocides to provide effective one or two stage cleaning disinfections. Its can be diluted up to 180 parts of either hard or soft water depend upon degree of soiling. very low intoxicity containing no perfume and non tainting provide effective action against gram +ve bacteria as well fungi and yeast."
+        },
+        {
+          "name": "BZ SANIKLOR",
+          "slug": "bz-saniklor",
+          "description": "General purpose bactericidal Detergant powder. Consists of mild alkaline, surfactants and orgenochlorine bactericides. It has been specifically developed to remove grease, body fats and general soiling from tiles and most other surfaces. BZ SANIKLOR doesnt not foam and therefore can be used to clean the surrounds of swimming pools and leisure pool areas."
+        },
+        {
+          "name": "BZ HAND SANITIZER",
+          "slug": "bz-hand-sanitizer",
+          "description": "A refeshing alcohol-based hand saniziter that kill 99% of most common illness germ in alittle as 15 second without water. Bz Hand Sanitizer used on hand without soap, water or towel, leaving them feeling refreshed and soft. Bz Hand Sanitizer is instant hand sanitizer formulated for used by employees in the food and beverage production and processing industries, where contaminated hand is great risk to safe food handling. It is applied for all employees whose hands are constantly control harmful pathogens usually transmitted by the hand. Studies shown the good hygiene practice is important for maintaining lifestyle. In fact over 80% of all infection illness are spread by the hand. When you can't get soap and water, instant Hand Sanitizer is a convenience effectively way to kill germs than may causes illness that are transmitted by hand. Use Bz Hand Sanitizer anytime at any place"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "name": "Stripper",
+      "slug": "stripper",
+      "url": "products/stripper.html",
+      "old_article_id": 102,
+      "product_count": 1,
+      "products": [
+        {
+          "name": "BZ QUICK STRIPPER",
+          "slug": "bz-quick-stripper",
+          "description": "An Emulsion polish stripper with blend alkalis, solvents and penetrating agents formulated to removes floor polish without machine scrubbing. Can avoid the need for rinsing when spray stripping"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "name": "Auto Dishwash",
+      "slug": "auto-dishwash",
+      "url": "products/auto-dishwash.html",
+      "old_article_id": 89,
+      "product_count": 3,
+      "products": [
+        {
+          "name": "BZ AUTO DISHWASH",
+          "slug": "bz-auto-dishwash",
+          "description": "A concentrate detergent dispensed through the BZ dosing system for use in machine dishwashers, Bz Autodish Wash will leave dishes and cutlery clean and sparkling"
+        },
+        {
+          "name": "BZ RINSEAID",
+          "slug": "bz-rinseaid",
+          "description": "Bz Rinseaid is a blend of low foaming non-ionic detergents and alcohols which ensure excellent wetting and draining properties. Bz Rinseaid is injected into the final rinse water through the BZ Chemical dosing system to speed up drying of crockery and leave a sparkling smear-free finish. Bz Rinseaid also act as a foam dispersant in the machine wash tank"
+        },
+        {
+          "name": "BRAVO",
+          "slug": "bravo",
+          "description": "A concentrated chlorinated detergent dispensed through the BZ Chemical dosing system for use in machine dishwashers, BRAVO will leave dishes and cutlery clean, sparkling and kill all germ to give hygiene result."
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "name": "Stainless Steel Cleaner",
+      "slug": "stainless-steel-cleaner",
+      "url": "products/stainless-steel-cleaner.html",
+      "old_article_id": 88,
+      "product_count": 2,
+      "products": [
+        {
+          "name": "BZ STAINLESS STEEL CLEANER & POLISH",
+          "slug": "bz-stainless-steel-cleaner-polish",
+          "description": "An emulsion cleaner and polish-maintainer that cleans, protects and give a brightened and shiny appearance. Remove stubborn stain and greasy mark from stainless steel and other bright metal surfaces. After cleaning, surfaces can be buffed to be left shining and germ free."
+        },
+        {
+          "name": "TWINKLE TINO",
+          "slug": "twinkle-tino",
+          "description": "This is a non-fuming mineral acid combined with selected surfactants and inhibitors which effectively clean all stainless steel surfaces and brighten it. It also de-rusts and descales metal to leave a passivated surface ready for further protective coating treatment if required."
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "name": "Car Care",
+      "slug": "car-care",
+      "url": "products/car-care.html",
+      "old_article_id": 87,
+      "product_count": 3,
+      "products": [
+        {
+          "name": "SNOW CAR SHAMPOO",
+          "slug": "snow-car-shampoo",
+          "description": "Snow Car Shampoo is a concentrated blend of neutral detergents, formulated to remove the heaviest grease and grime from both new and used vehicles without affecting the paintwork"
+        },
+        {
+          "name": "ENGINE CLEANER",
+          "slug": "engine-cleaner",
+          "description": "A concentrated blend of detergents and sequestering agents combined to effectively remove traffic film, oils and grease from all kinds of engine vehicles and most hard surfaces. Does not contain any caustic alkalis and is formulated to be used with safety on most painted surfaces."
+        },
+        {
+          "name": "POLISH TYRE",
+          "slug": "polish-tyre",
+          "description": "A silicon formulated which restores vehicle tyre to a new showroom finish"
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "name": "Oil & Gas",
+      "slug": "oil-and-gas",
+      "url": "products/oil-and-gas.html",
+      "old_article_id": 103,
+      "product_count": 2,
+      "products": [
+        {
+          "name": "RIGWASH",
+          "slug": "rigwash",
+          "description": "Rigwash 5415 and Rigwsah 5569 is biodegradable waterbase concentrated for oil & Gas rigwash/deckwash"
+        },
+        {
+          "name": "BZ OIL SPILLS DISPERSANT (OSD)",
+          "slug": "bz-oil-spills-dispersant-osd",
+          "description": "Reliable oils spill dispersant"
+        }
+      ]
+    }
+  ],
+  "unlisted_categories": [
+    {
+      "name": "Disinfectant",
+      "note": "Shown on the old Our Product page but has no content (its link opened Oil & Gas). See BUILD-PROMPT §14 decision 3."
+    }
+  ]
+}

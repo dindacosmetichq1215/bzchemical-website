@@ -1,0 +1,43 @@
+{
+  "_note": "Suggested corrections for client approval (BUILD-PROMPT §14 decisions 1 and 2). NOT applied by default; the site uses the verbatim text. If approved, apply each 'find' → 'replace' exactly where listed.",
+  "typos": [
+    { "where": "About Us → Quality", "find": "suich as", "replace": "such as" },
+    { "where": "About Us → Quality + Home chips", "find": "Hunstman Corporation", "replace": "Huntsman Corporation" },
+    { "where": "Business Partners → Hotel", "find": "Gold Club", "replace": "Golf Club" },
+    { "where": "Business Partners → Oil and Gas", "find": "biogradable", "replace": "biodegradable" },
+    { "where": "Business Partners → Food Factories", "find": "We has been supplies to various food grade chemicals", "replace": "We have been supplying various food grade chemicals" },
+    { "where": "Degreaser → Aromok", "find": "vegertable", "replace": "vegetable" },
+    { "where": "Degreaser → Aromok table", "find": "contains is a quaternary ammonium biocide which is active againts", "replace": "contains a quaternary ammonium biocide which is active against" },
+    { "where": "Degreaser → Solvent Degreaser", "find": "cut quickly though grease", "replace": "cut quickly through grease" },
+    { "where": "Degreaser → Safety Solvent", "find": "Cab be applied", "replace": "Can be applied" },
+    { "where": "Detergent → Super Kleen table", "find": "Steak - Free Rinsing / leaves dishes steak free", "replace": "Streak-Free Rinsing / leaves dishes streak free" },
+    { "where": "Detergent → Super Kleen table", "find": "hardand", "replace": "hard and" },
+    { "where": "Detergent → Super Kleen table", "find": "a pleas citrus aroma", "replace": "a pleasant citrus aroma" },
+    { "where": "Detergent → BZ Destainer", "find": "Distaining Powder", "replace": "Destaining Powder" },
+    { "where": "Bleach → BZ Saniklor", "find": "detergant", "replace": "detergent" },
+    { "where": "Bleach → BZ Saniklor", "find": "orgenochlorine", "replace": "organochlorine" },
+    { "where": "Bleach → BZ Saniklor", "find": "doesn't not foam", "replace": "does not foam" },
+    { "where": "Freshener → Strawberry", "find": "unpleasant dour", "replace": "unpleasant odour" },
+    { "where": "Freshener → Strawberry", "find": "biogredable", "replace": "biodegradable" },
+    { "where": "Freshener → Orange", "find": "neutral floral dream perfume", "replace": "neutral orange perfume" },
+    { "where": "Freshener → Floral Dream / Orange", "find": "It wills removing", "replace": "It will remove" },
+    { "where": "Toilet Maintenance → Toilet Bowl Cleaner", "find": "discales", "replace": "descales" },
+    { "where": "Toilet Maintenance → Speedee Act", "find": "buit is also", "replace": "but is also" },
+    { "where": "Toilet Maintenance → Pine Cleaner", "find": "effeciently", "replace": "efficiently" },
+    { "where": "Hand Soap → BZ Industrial Hand Cleaner", "find": "Contain a lend of", "replace": "Contains a blend of" },
+    { "where": "Hand Soap → BZ Industrial Hand Cleaner", "find": "fact-acting", "replace": "fast-acting" },
+    { "where": "Hand Soap → Barrier Cream", "find": "againts", "replace": "against" },
+    { "where": "Floor Specialist → Biotek Pine/Citrus", "find": "fragance", "replace": "fragrance" },
+    { "where": "Floor Specialist → BZ Poxy Seal", "find": "A single park clears", "replace": "A single pack clear" },
+    { "where": "Floor Specialist → BZ Poxy Seal table", "find": "Good Adhension", "replace": "Good Adhesion" },
+    { "where": "Floor Specialist → BZ Poxy Seal table", "find": "penetration throw your floors", "replace": "penetration through your floors" },
+    { "where": "Floor Specialist → Mosaic Cleaner", "find": "mortar strains", "replace": "mortar stains" },
+    { "where": "Food Sanitizer → BZ Hand Sanitizer", "find": "refeshing alcohol-based hand saniziter", "replace": "refreshing alcohol-based hand sanitizer" },
+    { "where": "Food Sanitizer → Heavy Duty Sanitizer", "find": "very low intoxicity", "replace": "very low toxicity" },
+    { "where": "Oil & Gas → Rigwash", "find": "Rigwsah 5569", "replace": "Rigwash 5569" }
+  ],
+  "outdated_claims": [
+    { "where": "Home → paragraph 1", "find": "For the past ten years,", "replace_suggestion": "Since 1996," },
+    { "where": "Our Company → paragraph 2", "find": "More than 12 years of experience", "replace_suggestion": "More than 30 years of experience" }
+  ]
+}

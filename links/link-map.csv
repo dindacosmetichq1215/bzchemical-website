@@ -1,0 +1,32 @@
+type,page / label,old_url,old_article_id,new_url,notes
+internal,Home,https://www.bzchemical.com/v2/,,index.html,Also /v2/index.php
+internal,Home (top bar),https://www.bzchemical.com/v2/index.php?option=com_content&view=frontpage&Itemid=77,,index.html,
+internal,Online Enquiry,https://www.bzchemical.com/v2/index.php?option=com_qcontacts&view=contact&id=1&Itemid=75,,online-enquiry.html,Form now posts to send-enquiry.php → info@bzchemical.com
+internal,Contact Us,https://www.bzchemical.com/v2/index.php?option=com_google&view=google&id=1&Itemid=76,,contact-us.html,
+internal,About Us,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=83&Itemid=72,83,about-us.html,
+internal,Our Product,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=86&Itemid=29,86,products.html,
+internal,Our Company,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=84&Itemid=73,84,our-company.html,
+internal,Our Business Partners,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=85&Itemid=74,85,business-partners.html,In-page anchors #1–#8 are kept on the new page
+internal,Degreaser,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=101&Itemid=78,101,products/degreaser.html,
+internal,Detergent,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=100%3Adetergent&catid=1%3Aproducts&Itemid=4,100,products/detergent.html,
+internal,Bleach,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=99%3Ableach&catid=1%3Aproducts&Itemid=4,99,products/bleach.html,
+internal,Freshener,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=98&Itemid=78,98,products/freshener.html,
+internal,Toilet Maintenance,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=97%3Adetergent&catid=1%3Aproducts&Itemid=4,97,products/toilet-maintenance.html,
+internal,Hand Soap,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=96%3Ableach&catid=1%3Aproducts&Itemid=4,96,products/hand-soap.html,
+internal,Body Care,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=95&Itemid=78,95,products/body-care.html,Old 'Stainless Steel Cleaner' box also pointed here by mistake
+internal,Glass Cleaner,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=94%3Adetergent&catid=1%3Aproducts&Itemid=4,94,products/glass-cleaner.html,
+internal,Floor Specialist,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=93%3Ableach&catid=1%3Aproducts&Itemid=4,93,products/floor-specialist.html,
+internal,Food Sanitizer,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=92%3Afreshener&catid=1%3Aproducts&Itemid=4,92,products/food-sanitizer.html,
+internal,Stripper,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=102%3Atoilet-maintenance&catid=1%3Aproducts&Itemid=4,102,products/stripper.html,
+internal,Auto Dishwash,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=89%3Ahand-soap&catid=1%3Aproducts&Itemid=4,89,products/auto-dishwash.html,
+internal,Stainless Steel Cleaner,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=88:stainless-steel-cleaner&catid=1:products,88,products/stainless-steel-cleaner.html,
+internal,Car Care,https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=87%3Aglass-cleaner&catid=1%3Aproducts&Itemid=4,87,products/car-care.html,
+internal,Oil & Gas (old 'Others' / 'Disinfectant' box),https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=103%3Acar-care&catid=1%3Aproducts&Itemid=29,103,products/oil-and-gas.html,
+internal,Orphan link (toilet-maintenance),https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=12:toilet-maintenance&catid=1:products,12,products/toilet-maintenance.html,Hidden empty link on old category pages
+internal,Orphan link (hand-soap),https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=13:hand-soap&catid=1:products,13,products/hand-soap.html,Hidden empty link on old category pages
+internal,Orphan link (shampoo),https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=14:shampoo&catid=1:products,14,products/body-care.html,Hidden empty link on old category pages
+internal,Orphan link (food-sanitizer),https://www.bzchemical.com/v2/index.php?option=com_content&view=article&id=17:food-sanitizer&catid=1:products,17,products/food-sanitizer.html,Hidden empty link on old category pages
+conversion/external,E-mail,mailto:info@bzchemical.com,,mailto:info@bzchemical.com,Kept everywhere
+conversion/external,Phone,(plain text +603 - 6188 8477),,tel:+60361888477,Now tap-to-call
+conversion/external,Footer credit,http://www.designetworks.com/,,http://www.designetworks.com/,"Kept, pending client decision"
+conversion/external,Map,(old com_google widget),,Google Maps embed + directions,See content/site.json → map
